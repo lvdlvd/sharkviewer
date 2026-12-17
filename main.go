@@ -4,6 +4,7 @@
 //	sharkviewer -addr :9000
 //	sharkviewer -addr :443 -cert fullchain.pem -key privkey.pem
 //	SHARK_AUTH=luuk:secret sharkviewer   # optional HTTP basic auth
+//	sharkviewer -data /var/lib/sharkviewer -upload-key s3cret   # store custom designs
 package main
 
 import (
@@ -14,6 +15,7 @@ import (
 	"crypto/subtle"
 	"embed"
 	"encoding/hex"
+	"encoding/json"
 	"flag"
 	"io/fs"
 	"log"
@@ -83,10 +85,6 @@ func handler(assets map[string]*asset) http.Handler {
 		if p == "/" {
 			p = "/index.html"
 		}
-		if p == "/healthz" {
-			w.Write([]byte("ok\n"))
-			return
-		}
 		a, ok := assets[p]
 		if !ok {
 			http.NotFound(w, r)
@@ -96,9 +94,6 @@ func handler(assets map[string]*asset) http.Handler {
 		h.Set("Content-Type", a.ctype)
 		h.Set("ETag", a.etag)
 		h.Set("Vary", "Accept-Encoding")
-		h.Set("X-Content-Type-Options", "nosniff")
-		h.Set("Referrer-Policy", "same-origin")
-		h.Set("Content-Security-Policy", "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'")
 		if p == "/index.html" {
 			h.Set("Cache-Control", "no-cache")
 		} else {
@@ -118,6 +113,16 @@ func handler(assets map[string]*asset) http.Handler {
 			return
 		}
 		w.Write(body)
+	})
+}
+
+func secure(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		h := w.Header()
+		h.Set("X-Content-Type-Options", "nosniff")
+		h.Set("Referrer-Policy", "same-origin")
+		h.Set("Content-Security-Policy", "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'")
+		next.ServeHTTP(w, r)
 	})
 }
 
@@ -154,6 +159,8 @@ func main() {
 	key := flag.String("key", "", "TLS key file (optional)")
 	auth := flag.String("auth", os.Getenv("SHARK_AUTH"), "optional basic auth as user:password (or env SHARK_AUTH)")
 	quiet := flag.Bool("quiet", false, "disable request logging")
+	dataDir := flag.String("data", os.Getenv("SHARK_DATA"), "directory for uploaded custom designs (or env SHARK_DATA); empty = no storage")
+	uploadKey := flag.String("upload-key", os.Getenv("SHARK_UPLOAD_KEY"), "key required to upload/delete designs (or env SHARK_UPLOAD_KEY); empty = uploads off")
 	flag.Parse()
 
 	mime.AddExtensionType(".bin", "application/octet-stream")
@@ -167,7 +174,28 @@ func main() {
 		log.Fatal(err)
 	}
 
-	var h http.Handler = handler(assets)
+	store := &designStore{dir: *dataDir, key: *uploadKey}
+	if err := json.Unmarshal(assets["/assets/template/sheet.json"].body, &store.sheet); err != nil {
+		log.Fatal("sheet.json: ", err)
+	}
+	if store.dir != "" {
+		if err := os.MkdirAll(store.dir, 0o750); err != nil {
+			log.Fatal(err)
+		}
+		log.Printf("designs stored in %s (uploads %s)", store.dir, map[bool]string{true: "enabled", false: "disabled: no -upload-key"}[store.uploads()])
+	}
+
+	mux := http.NewServeMux()
+	mux.Handle("/", handler(assets))
+	mux.HandleFunc("GET /healthz", func(w http.ResponseWriter, r *http.Request) { w.Write([]byte("ok\n")) })
+	mux.HandleFunc("GET /api/config", store.config)
+	mux.HandleFunc("GET /api/designs", store.list)
+	mux.HandleFunc("POST /api/designs", store.upload)
+	mux.HandleFunc("DELETE /api/designs/{id}", store.remove)
+	mux.HandleFunc("GET /designs/{id}", store.serve)
+	mux.HandleFunc("GET /designs/{id}/thumb", store.serve)
+
+	var h http.Handler = secure(mux)
 	if *auth != "" {
 		if !strings.Contains(*auth, ":") {
 			log.Fatal("-auth must be user:password")
@@ -182,7 +210,7 @@ func main() {
 		Addr:              *addr,
 		Handler:           h,
 		ReadHeaderTimeout: 10 * time.Second,
-		WriteTimeout:      60 * time.Second,
+		WriteTimeout:      5 * time.Minute,
 		IdleTimeout:       120 * time.Second,
 	}
 	go func() {

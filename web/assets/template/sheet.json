@@ -1,0 +1,81 @@
+{
+ "width": 2048,
+ "height": 6174,
+ "side": {
+  "y": 200,
+  "h": 608,
+  "bounds": [
+   -70.0,
+   226.0,
+   -26.0,
+   61.875
+  ]
+ },
+ "right": {
+  "y": 872,
+  "h": 608,
+  "bounds": [
+   -70.0,
+   226.0,
+   -26.0,
+   61.875
+  ],
+  "mirror": true
+ },
+ "top": {
+  "y": 1544,
+  "h": 2283,
+  "bounds": [
+   -70.0,
+   226.0,
+   -165.0,
+   165.0
+  ],
+  "flip": true
+ },
+ "bottom": {
+  "y": 3891,
+  "h": 2283,
+  "bounds": [
+   -70.0,
+   226.0,
+   -165.0,
+   165.0
+  ],
+  "flip": false
+ },
+ "guide": "#19b5fe",
+ "background": "#c9ced5",
+ "keys": [
+  {
+   "hex": "#ff00ff",
+   "name": "Magenta key",
+   "default": "IP 5776"
+  },
+  {
+   "hex": "#00ff00",
+   "name": "Green key",
+   "default": "IP 5758"
+  },
+  {
+   "hex": "#00ffff",
+   "name": "Cyan key",
+   "default": "IP 5767"
+  },
+  {
+   "hex": "#0000ff",
+   "name": "Blue key",
+   "default": "IP 5747"
+  },
+  {
+   "hex": "#ff8000",
+   "name": "Orange key",
+   "default": "IP 5722"
+  },
+  {
+   "hex": "#8000ff",
+   "name": "Purple key",
+   "default": "IP 5779"
+  }
+ ]
+}

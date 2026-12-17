@@ -26,5 +26,6 @@ assets:
 	python3 build/run.py build/masks.py
 	python3 build/schemes.py
 	python3 build/thumbs.py
+	python3 build/run.py build/template.py
 
 .PHONY: linux run assets

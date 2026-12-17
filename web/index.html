@@ -36,6 +36,35 @@
     </section>
 
     <section>
+      <h2>Custom designs</h2>
+      <div id="customs" class="schemes"></div>
+      <p id="customs-empty" class="hint">An artist can paint the whole livery on the template and upload it here; it is draped over the 3D model.</p>
+      <div class="custom-actions">
+        <label class="btn">Upload artwork…<input type="file" id="upload" accept="image/png,image/jpeg" hidden></label>
+        <a class="btn" href="assets/template/template.png" download="shark-template.png">Template PNG</a>
+        <a class="btn" href="assets/template/template.svg" download="shark-template.svg">SVG</a>
+      </div>
+      <p id="upload-status" class="hint" role="status"></p>
+      <form id="save-form" class="save-form" hidden>
+        <input id="design-name" maxlength="60" placeholder="Design name" required>
+        <input id="upload-key" type="password" placeholder="Upload key" autocomplete="current-password">
+        <button type="submit" class="primary">Save &amp; share</button>
+      </form>
+      <p id="local-note" class="hint" hidden>Preview only: this server doesn't store designs, so links won't include it.</p>
+      <button id="delete-design" class="linkish" hidden>Delete this design from the server</button>
+      <details class="help">
+        <summary>How to paint a design</summary>
+        <ol>
+          <li>Download the template (PNG, or SVG with layers) and paint inside the white shapes: left side, right side, top, underside. Leave the right side blank to mirror the left.</li>
+          <li>Anything you paint is used as drawn: gradients, illustrations, lettering.</li>
+          <li>Pure white stays the <em>base colour</em> and can be changed here.</li>
+          <li>Areas in the key colours (#FF00FF, #00FF00, #00FFFF, #0000FF, #FF8000, #8000FF) become colour slots the customer picks from the foil palette.</li>
+          <li>Hide the cyan guide lines, keep the canvas size, export PNG, and upload it (or drag it onto the 3D view).</li>
+        </ol>
+      </details>
+    </section>
+
+    <section>
       <h2>Colours</h2>
       <div id="slots" class="slots"></div>
       <p id="advice" class="advice" hidden>The look book advises lighter shades on composite parts: dark foils get hot in the sun. Check with SHARK.AERO before committing to a dark base.</p>

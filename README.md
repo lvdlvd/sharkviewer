@@ -21,6 +21,40 @@ SHARK_AUTH=luuk:changeme ./sharkviewer -addr :8080   # optional basic auth (or -
 Responses are gzip-compressed once at startup and carry ETags, so after the first visit
 the 6.4 MB model (2.8 MB on the wire) comes from the browser cache.
 
+## Custom designs (artist workflow)
+
+An artist can paint a complete livery on a flat template, and the viewer drapes it over the 3D model.
+
+1. Download the template from the app (**Template PNG**, or **SVG** with layers for Illustrator, Inkscape or Affinity).
+   It's one 2048 × 6174 px sheet with four projections of the model:
+   **left side** (nose left), **right side** (nose right, optional), **top** (seen from above) and **underside**
+   (seen from below). The fuselage blends the side, top and underside views by surface angle; wings and
+   stabiliser use top and underside. A blank right side mirrors the left side; paint it when lettering or
+   graphics differ (e.g. a registration that must read correctly on both sides).
+2. Paint inside the white shapes. Anything painted (gradients, illustrations, photos, lettering) is used **as drawn**, with two exceptions:
+   * **Pure white** stays the **base colour**, which the customer can change.
+   * **Key colours** become **colour slots** the customer picks from the foil palette:
+     `#FF00FF` `#00FF00` `#00FFFF` `#0000FF` `#FF8000` `#8000FF`. Anti-aliased edges are unmixed,
+     so a configurable stripe can sit cleanly over artwork. Don't use these exact values as "real" colours.
+   * The canopy is always rendered as glass; paint under it is ignored.
+3. Hide the cyan guide layer (the uploader also removes it if forgotten), keep the canvas size, export PNG.
+4. In the app: **Upload artwork…** (or drag the PNG onto the 3D view). It's processed in the browser.
+   To get a shareable link, give it a name and **Save & share** with the upload key.
+
+`docs/example-design.png` is a sample sheet with artwork, lettering on both sides and four key colours.
+
+Designs are stored content-addressed in the data directory (`<id>.img`, `<id>.thumb.png`, `<id>.json`);
+the link is `/?s=d:<id>&c=…`. Uploads need `-upload-key`; without `-data` the app is preview-only.
+
+```sh
+./sharkviewer -data ./designs -upload-key 's3cret'          # or SHARK_DATA / SHARK_UPLOAD_KEY
+curl -X POST -H 'X-Upload-Key: s3cret' --data-binary @design.png 'http://localhost:8080/api/designs?name=Sunset'
+curl -X DELETE -H 'X-Upload-Key: s3cret' http://localhost:8080/api/designs/<id>
+```
+
+API: `GET /api/config`, `GET /api/designs`, `POST /api/designs?name=` (PNG/JPEG, ≤ 40 MB, template
+proportions), `DELETE /api/designs/{id}`, `GET /designs/{id}`, `GET /designs/{id}/thumb`.
+
 ## Deploy on shark.callippo.net
 
 The easiest way to get HTTPS is Caddy in front of the binary. Caddy gets and renews the
@@ -34,6 +68,9 @@ sudo systemctl daemon-reload && sudo systemctl enable --now sharkviewer
 # Caddy: append deploy/Caddyfile to /etc/caddy/Caddyfile, then
 sudo systemctl reload caddy
 ```
+
+The unit keeps designs in `/var/lib/sharkviewer` (systemd `StateDirectory`). Set the upload key with
+`sudo systemctl edit sharkviewer` → `[Service]` `Environment=SHARK_UPLOAD_KEY=…`, then restart.
 
 DNS: an A/AAAA record for `shark.callippo.net` pointing at the server, with ports 80 and 443 open.
 Without Caddy you can point `-cert/-key` at existing certificates and listen on `:443` directly
@@ -50,8 +87,8 @@ consider enabling basic auth (`SHARK_AUTH` in the unit file).
 
 | param | meaning |
 |---|---|
-| `s`  | scheme id: `plain v01 v02 v03 v04 v05 mozaic net flame` |
-| `c`  | colour codes for the scheme's elements, in order, without `IP ` (`M5701` = matt white) |
+| `s`  | scheme id: `plain v01 v02 v03 v04 v05 mozaic net flame`, or `d:<id>` for a saved custom design |
+| `c`  | colour codes for the scheme's elements (custom: the six key colours), in order, without `IP ` (`M5701` = matt white) |
 | `b`  | base colour |
 | `r`, `rc` | registration text and its colour |
 | `v`  | camera azimuth, polar angle, distance |

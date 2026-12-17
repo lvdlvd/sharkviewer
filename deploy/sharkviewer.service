@@ -4,8 +4,11 @@ After=network-online.target
 Wants=network-online.target
 
 [Service]
-ExecStart=/usr/local/bin/sharkviewer -addr 127.0.0.1:8080
+ExecStart=/usr/local/bin/sharkviewer -addr 127.0.0.1:8080 -data /var/lib/sharkviewer
+# Uploads of custom designs are only enabled when a key is set (use `systemctl edit sharkviewer`):
+# Environment=SHARK_UPLOAD_KEY=change-me
 # Environment=SHARK_AUTH=luuk:changeme
+StateDirectory=sharkviewer
 DynamicUser=yes
 Restart=on-failure
 NoNewPrivileges=yes
@@ -16,7 +19,7 @@ PrivateDevices=yes
 ProtectKernelTunables=yes
 ProtectControlGroups=yes
 RestrictAddressFamilies=AF_INET AF_INET6
-MemoryMax=256M
+MemoryMax=512M
 
 [Install]
 WantedBy=multi-user.target
