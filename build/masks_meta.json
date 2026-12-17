@@ -1,0 +1,58 @@
+{
+ "v01": {
+  "side": [
+   "v01_side.png"
+  ],
+  "top": [
+   "v01_top.png"
+  ]
+ },
+ "v02": {
+  "side": [
+   "v02_side.png"
+  ],
+  "top": [
+   "v02_top.png"
+  ]
+ },
+ "v03": {
+  "side": [
+   "v03_side.png"
+  ],
+  "top": [
+   "v03_top.png"
+  ]
+ },
+ "v04": {
+  "side": [
+   "v04_side.png"
+  ],
+  "top": [
+   "v04_top.png"
+  ]
+ },
+ "v05": {
+  "side": [
+   "v05_side.png"
+  ],
+  "top": [
+   "v05_top.png"
+  ]
+ },
+ "mozaic": {
+  "side": [
+   "mozaic_side.png"
+  ]
+ },
+ "net": {
+  "side": [
+   "net_side.png"
+  ]
+ },
+ "flame": {
+  "side": [
+   "flame_side.png",
+   "flame_side2.png"
+  ]
+ }
+}

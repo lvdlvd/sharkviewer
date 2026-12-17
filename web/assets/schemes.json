@@ -1,0 +1,216 @@
+{
+ "base": "IP 5701",
+ "schemes": [
+  {
+   "id": "plain",
+   "title": "Plain",
+   "family": "Solid",
+   "slots": [],
+   "presets": [
+    []
+   ],
+   "side": [],
+   "top": []
+  },
+  {
+   "id": "v01",
+   "title": "V01",
+   "family": "Pre-defined",
+   "slots": [
+    "Outline",
+    "Accent",
+    "Shadow"
+   ],
+   "presets": [
+    [
+     "IP 5793",
+     "IP 5754",
+     "IP 5711"
+    ],
+    [
+     "IP 5793",
+     "IP 5733",
+     "IP 5747"
+    ]
+   ],
+   "side": [
+    "v01_side.png"
+   ],
+   "top": [
+    "v01_top.png"
+   ]
+  },
+  {
+   "id": "v02",
+   "title": "V02",
+   "family": "Pre-defined",
+   "slots": [
+    "Pinstripe",
+    "Bolt",
+    "Stripe"
+   ],
+   "presets": [
+    [
+     "IP 5740",
+     "IP 5710",
+     "IP 5798"
+    ]
+   ],
+   "side": [
+    "v02_side.png"
+   ],
+   "top": [
+    "v02_top.png"
+   ]
+  },
+  {
+   "id": "v03",
+   "title": "V03",
+   "family": "Pre-defined",
+   "slots": [
+    "Band",
+    "Swoosh"
+   ],
+   "presets": [
+    [
+     "IP 5711",
+     "IP 5733"
+    ]
+   ],
+   "side": [
+    "v03_side.png"
+   ],
+   "top": [
+    "v03_top.png"
+   ]
+  },
+  {
+   "id": "v04",
+   "title": "V04",
+   "family": "Pre-defined",
+   "slots": [
+    "Shadow",
+    "Flash",
+    "Pinline"
+   ],
+   "presets": [
+    [
+     "IP 5711",
+     "IP 5798",
+     "IP 5733"
+    ],
+    [
+     "IP 5711",
+     "IP 5747",
+     "IP 5733"
+    ]
+   ],
+   "side": [
+    "v04_side.png"
+   ],
+   "top": [
+    "v04_top.png"
+   ]
+  },
+  {
+   "id": "v05",
+   "title": "V05",
+   "family": "Pre-defined",
+   "slots": [
+    "Stripe",
+    "Accent"
+   ],
+   "presets": [
+    [
+     "IP 5795",
+     "IP 5772"
+    ],
+    [
+     "IP 5747",
+     "IP 5704"
+    ]
+   ],
+   "side": [
+    "v05_side.png"
+   ],
+   "top": [
+    "v05_top.png"
+   ]
+  },
+  {
+   "id": "mozaic",
+   "title": "Mozaic",
+   "family": "Liquid foil",
+   "slots": [
+    "Pixel light",
+    "Pixel main",
+    "Pixel dark"
+   ],
+   "presets": [
+    [
+     "IP 5710",
+     "IP 5733",
+     "IP 5707"
+    ],
+    [
+     "IP 5710",
+     "IP 5770",
+     "IP 5707"
+    ]
+   ],
+   "side": [
+    "mozaic_side.png"
+   ],
+   "top": []
+  },
+  {
+   "id": "net",
+   "title": "Net",
+   "family": "Liquid foil",
+   "slots": [
+    "Fill",
+    "Net",
+    "Ghost net"
+   ],
+   "presets": [
+    [
+     "IP 5714",
+     "IP 5795",
+     "IP 5711"
+    ]
+   ],
+   "side": [
+    "net_side.png"
+   ],
+   "top": []
+  },
+  {
+   "id": "flame",
+   "title": "Flame",
+   "family": "Liquid foil",
+   "slots": [
+    "Yellow",
+    "Ochre",
+    "Orange",
+    "Red",
+    "Sky",
+    "Deep"
+   ],
+   "presets": [
+    [
+     "IP 5714",
+     "IP 5781",
+     "IP 5721",
+     "IP 5725",
+     "IP 5736",
+     "IP 5747"
+    ]
+   ],
+   "side": [
+    "flame_side.png",
+    "flame_side2.png"
+   ],
+   "top": []
+  }
+ ]
+}

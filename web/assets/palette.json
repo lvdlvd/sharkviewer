@@ -1,0 +1,488 @@
+[
+{
+"code": "IP 5701",
+"name": "White",
+"hex": "#ededee",
+"finish": "gloss"
+},
+{
+"code": "IP M5701",
+"name": "White Matt",
+"hex": "#ededee",
+"finish": "matt"
+},
+{
+"code": "IP 5703",
+"name": "Transparent",
+"hex": "#e3dfce",
+"finish": "gloss"
+},
+{
+"code": "IP M5703",
+"name": "Transparent Matt",
+"hex": "#e3dfce",
+"finish": "matt"
+},
+{
+"code": "IP 5782",
+"name": "Cream",
+"hex": "#dfc690",
+"finish": "gloss"
+},
+{
+"code": "IP 5781",
+"name": "Beige",
+"hex": "#d6c187",
+"finish": "gloss"
+},
+{
+"code": "IP 5780",
+"name": "Sand",
+"hex": "#ead39a",
+"finish": "gloss"
+},
+{
+"code": "IP 5712",
+"name": "Primrose",
+"hex": "#f8e229",
+"finish": "gloss"
+},
+{
+"code": "IP 5714",
+"name": "Bright Yellow",
+"hex": "#f0ce29",
+"finish": "gloss"
+},
+{
+"code": "IP 5715",
+"name": "Yellow",
+"hex": "#ecc22c",
+"finish": "gloss"
+},
+{
+"code": "IP 5717",
+"name": "Explosive Yellow",
+"hex": "#e8be31",
+"finish": "gloss"
+},
+{
+"code": "IP 5716",
+"name": "Sunflower",
+"hex": "#e7b72e",
+"finish": "gloss"
+},
+{
+"code": "IP 5720",
+"name": "Apricot",
+"hex": "#da9932",
+"finish": "gloss"
+},
+{
+"code": "IP 5721",
+"name": "Marigold",
+"hex": "#cd712f",
+"finish": "gloss"
+},
+{
+"code": "IP 5722",
+"name": "Orange",
+"hex": "#cf7830",
+"finish": "gloss"
+},
+{
+"code": "IP 5723",
+"name": "Tangerine",
+"hex": "#c65d2d",
+"finish": "gloss"
+},
+{
+"code": "IP 5719",
+"name": "Imitation Gold",
+"hex": "#c39b3a",
+"finish": "gloss"
+},
+{
+"code": "IP 5772",
+"name": "Intense Orange",
+"hex": "#c45d2f",
+"finish": "gloss"
+},
+{
+"code": "IP 5725",
+"name": "Warm Red",
+"hex": "#bb3b2f",
+"finish": "gloss"
+},
+{
+"code": "IP 5726",
+"name": "Poppy",
+"hex": "#b63e2f",
+"finish": "gloss"
+},
+{
+"code": "IP 5724",
+"name": "Bright Red",
+"hex": "#9f442f",
+"finish": "gloss"
+},
+{
+"code": "IP 5774",
+"name": "Crimson",
+"hex": "#a0322f",
+"finish": "gloss"
+},
+{
+"code": "IP 5728",
+"name": "Flame Red",
+"hex": "#a4302f",
+"finish": "gloss"
+},
+{
+"code": "IP 5727",
+"name": "Medium Red",
+"hex": "#a4302f",
+"finish": "gloss"
+},
+{
+"code": "IP 5729",
+"name": "Tomato",
+"hex": "#a52d2e",
+"finish": "gloss"
+},
+{
+"code": "IP 5738",
+"name": "Red",
+"hex": "#813a2d",
+"finish": "gloss"
+},
+{
+"code": "IP 5732",
+"name": "Carmine Red",
+"hex": "#8c2d2d",
+"finish": "gloss"
+},
+{
+"code": "IP 5730",
+"name": "Cherry",
+"hex": "#932d2e",
+"finish": "gloss"
+},
+{
+"code": "IP 5733",
+"name": "Scarlet",
+"hex": "#a72e32",
+"finish": "gloss"
+},
+{
+"code": "IP 5735",
+"name": "Ruby",
+"hex": "#522923",
+"finish": "gloss"
+},
+{
+"code": "IP 5734",
+"name": "Burgundy",
+"hex": "#512129",
+"finish": "gloss"
+},
+{
+"code": "IP 5771",
+"name": "Pink",
+"hex": "#cf83a7",
+"finish": "gloss"
+},
+{
+"code": "IP 5776",
+"name": "Cyclamen",
+"hex": "#9b2c55",
+"finish": "gloss"
+},
+{
+"code": "IP 5773",
+"name": "Lavender",
+"hex": "#836ea1",
+"finish": "gloss"
+},
+{
+"code": "IP 5779",
+"name": "Violet",
+"hex": "#403472",
+"finish": "gloss"
+},
+{
+"code": "IP 5744",
+"name": "Skanska Blue",
+"hex": "#393f53",
+"finish": "gloss"
+},
+{
+"code": "IP 5745",
+"name": "Stratos Blue",
+"hex": "#23294c",
+"finish": "gloss"
+},
+{
+"code": "IP 5759",
+"name": "Mid Blue",
+"hex": "#242a4b",
+"finish": "gloss"
+},
+{
+"code": "IP 5757",
+"name": "King Blue",
+"hex": "#262d52",
+"finish": "gloss"
+},
+{
+"code": "IP 5756",
+"name": "Royal Blue",
+"hex": "#2a3158",
+"finish": "gloss"
+},
+{
+"code": "IP 5760",
+"name": "Deep Blue",
+"hex": "#242a4b",
+"finish": "gloss"
+},
+{
+"code": "IP 5764",
+"name": "Denim Blue",
+"hex": "#212544",
+"finish": "gloss"
+},
+{
+"code": "IP 5749",
+"name": "Ultramarine",
+"hex": "#2b335d",
+"finish": "gloss"
+},
+{
+"code": "IP 5755",
+"name": "Atlantic Blue",
+"hex": "#2b335d",
+"finish": "gloss"
+},
+{
+"code": "IP 5747",
+"name": "Reflex Blue",
+"hex": "#2b407e",
+"finish": "gloss"
+},
+{
+"code": "IP 5746",
+"name": "Vivid Blue",
+"hex": "#304486",
+"finish": "gloss"
+},
+{
+"code": "IP 5748",
+"name": "Cosmos",
+"hex": "#2c437c",
+"finish": "gloss"
+},
+{
+"code": "IP 5743",
+"name": "Marina",
+"hex": "#305190",
+"finish": "gloss"
+},
+{
+"code": "IP 5739",
+"name": "Dynamic Blue",
+"hex": "#3d73a3",
+"finish": "gloss"
+},
+{
+"code": "IP 5741",
+"name": "Ocean",
+"hex": "#406fa6",
+"finish": "gloss"
+},
+{
+"code": "IP 5740",
+"name": "Olympic Blue",
+"hex": "#4a7db4",
+"finish": "gloss"
+},
+{
+"code": "IP 5742",
+"name": "Pacific",
+"hex": "#3f6491",
+"finish": "gloss"
+},
+{
+"code": "IP 5736",
+"name": "Light Blue",
+"hex": "#5a9dc4",
+"finish": "gloss"
+},
+{
+"code": "IP 5737",
+"name": "Sky",
+"hex": "#5492b3",
+"finish": "gloss"
+},
+{
+"code": "IP 5767",
+"name": "Turquoise",
+"hex": "#4e8895",
+"finish": "gloss"
+},
+{
+"code": "IP 5769",
+"name": "Aegean",
+"hex": "#426f78",
+"finish": "gloss"
+},
+{
+"code": "IP 5768",
+"name": "Light Aqua",
+"hex": "#528d8b",
+"finish": "gloss"
+},
+{
+"code": "IP 5753",
+"name": "Peppermint",
+"hex": "#94b799",
+"finish": "gloss"
+},
+{
+"code": "IP 5754",
+"name": "Lime",
+"hex": "#91b949",
+"finish": "gloss"
+},
+{
+"code": "IP 5758",
+"name": "Grass",
+"hex": "#5f9949",
+"finish": "gloss"
+},
+{
+"code": "IP 5770",
+"name": "Tropical Green",
+"hex": "#518c51",
+"finish": "gloss"
+},
+{
+"code": "IP 5762",
+"name": "Cactus",
+"hex": "#4b8257",
+"finish": "gloss"
+},
+{
+"code": "IP 5763",
+"name": "Kelly Green",
+"hex": "#416c44",
+"finish": "gloss"
+},
+{
+"code": "IP 5765",
+"name": "Forest Green",
+"hex": "#2b4431",
+"finish": "gloss"
+},
+{
+"code": "IP 5766",
+"name": "Dark Green",
+"hex": "#2f3d34",
+"finish": "gloss"
+},
+{
+"code": "IP 5794",
+"name": "Chocolate",
+"hex": "#362a22",
+"finish": "gloss"
+},
+{
+"code": "IP 5710",
+"name": "Pearl Grey",
+"hex": "#c0c0bd",
+"finish": "gloss"
+},
+{
+"code": "IP 5711",
+"name": "Light Grey",
+"hex": "#999b97",
+"finish": "gloss"
+},
+{
+"code": "IP 5705",
+"name": "Dove Grey",
+"hex": "#8a8e84",
+"finish": "gloss"
+},
+{
+"code": "IP 5704",
+"name": "Tele Grey",
+"hex": "#807f80",
+"finish": "gloss"
+},
+{
+"code": "IP 5706",
+"name": "Reef Grey",
+"hex": "#7c7970",
+"finish": "gloss"
+},
+{
+"code": "IP 5707",
+"name": "Graphite",
+"hex": "#585c5a",
+"finish": "gloss"
+},
+{
+"code": "IP 5798",
+"name": "Dark Grey",
+"hex": "#464846",
+"finish": "gloss"
+},
+{
+"code": "IP 5796",
+"name": "Silver",
+"hex": "#8b8d8a",
+"finish": "metallic"
+},
+{
+"code": "IP 5786",
+"name": "Sparkling Silver",
+"hex": "#8d8d8d",
+"finish": "sparkle"
+},
+{
+"code": "IP 5797",
+"name": "Gold",
+"hex": "#8d7d54",
+"finish": "metallic"
+},
+{
+"code": "IP 5787",
+"name": "Sparkling Gold",
+"hex": "#928557",
+"finish": "sparkle"
+},
+{
+"code": "IP 5793",
+"name": "Silver Shadow",
+"hex": "#616162",
+"finish": "metallic"
+},
+{
+"code": "IP 5799",
+"name": "Gun Metal",
+"hex": "#444441",
+"finish": "metallic"
+},
+{
+"code": "IP 5792",
+"name": "Light Granite",
+"hex": "#3d3b33",
+"finish": "gloss"
+},
+{
+"code": "IP 5795",
+"name": "Granite",
+"hex": "#3a3933",
+"finish": "gloss"
+}
+]

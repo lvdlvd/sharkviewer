@@ -1,0 +1,386 @@
+{
+ "v01": {
+  "title": "V01",
+  "family": "Pre-defined",
+  "source": "v01",
+  "slots": [
+   {
+    "label": "Outline",
+    "match": "#656364"
+   },
+   {
+    "label": "Accent",
+    "match": "#d8e055"
+   },
+   {
+    "label": "Shadow",
+    "match": "#b8b9bd"
+   }
+  ],
+  "presets": [
+   [
+    "#656364",
+    "#d8e055",
+    "#b8b9bd"
+   ],
+   [
+    "#656364",
+    "#a81414",
+    "#1c388b"
+   ]
+  ],
+  "extras": [
+   "#141414"
+  ],
+  "side_blank": [
+   [
+    0.62,
+    0.57,
+    0.72,
+    0.68
+   ],
+   [
+    0.815,
+    0.42,
+    0.865,
+    0.52
+   ]
+  ],
+  "top_opts": {
+   "erode": 27,
+   "min_area": 120
+  }
+ },
+ "v02": {
+  "title": "V02",
+  "family": "Pre-defined",
+  "source": "v02",
+  "slots": [
+   {
+    "label": "Pinstripe",
+    "match": "#3488c6"
+   },
+   {
+    "label": "Bolt",
+    "match": "#d8d9db"
+   },
+   {
+    "label": "Stripe",
+    "match": "#3a3b3c"
+   }
+  ],
+  "presets": [
+   [
+    "#3488c6",
+    "#d8d9db",
+    "#3a3b3c"
+   ]
+  ],
+  "extras": [],
+  "side_blank": [
+   [
+    0.76,
+    0.51,
+    0.855,
+    0.61
+   ],
+   [
+    0.205,
+    0.64,
+    0.255,
+    0.74
+   ]
+  ],
+  "top_opts": {
+   "erode": 27,
+   "min_area": 120
+  }
+ },
+ "v03": {
+  "title": "V03",
+  "family": "Pre-defined",
+  "source": "v03",
+  "slots": [
+   {
+    "label": "Band",
+    "match": "#949494"
+   },
+   {
+    "label": "Swoosh",
+    "match": "#c72127"
+   }
+  ],
+  "presets": [
+   [
+    "#949494",
+    "#c72127"
+   ]
+  ],
+  "extras": [
+   "#141414"
+  ],
+  "side_blank": [
+   [
+    0.615,
+    0.565,
+    0.715,
+    0.67
+   ],
+   [
+    0.815,
+    0.32,
+    0.878,
+    0.45
+   ]
+  ],
+  "top_opts": {
+   "erode": 27,
+   "min_area": 120
+  }
+ },
+ "v04": {
+  "title": "V04",
+  "family": "Pre-defined",
+  "source": "v04",
+  "slots": [
+   {
+    "label": "Shadow",
+    "match": "#a6a7ab"
+   },
+   {
+    "label": "Flash",
+    "match": "#2d2b2c"
+   },
+   {
+    "label": "Pinline",
+    "match": "#cd1719"
+   }
+  ],
+  "presets": [
+   [
+    "#a6a7ab",
+    "#2d2b2c",
+    "#cd1719"
+   ],
+   [
+    "#a6a7ab",
+    "#1c388b",
+    "#cd1719"
+   ]
+  ],
+  "extras": [],
+  "side_blank": [
+   [
+    0.668,
+    0.685,
+    0.765,
+    0.775
+   ],
+   [
+    0.2,
+    0.67,
+    0.245,
+    0.76
+   ]
+  ],
+  "top_opts": {
+   "erode": 27,
+   "min_area": 120
+  },
+  "opts": {
+   "open": 0,
+   "min_area": 40
+  }
+ },
+ "v05": {
+  "title": "V05",
+  "family": "Pre-defined",
+  "source": "v05",
+  "slots": [
+   {
+    "label": "Stripe",
+    "match": "#000000"
+   },
+   {
+    "label": "Accent",
+    "match": "#d34026"
+   }
+  ],
+  "presets": [
+   [
+    "#000000",
+    "#d34026"
+   ],
+   [
+    "#1c388b",
+    "#6e7482"
+   ]
+  ],
+  "extras": [],
+  "side_blank": [
+   [
+    0.615,
+    0.56,
+    0.71,
+    0.66
+   ],
+   [
+    0.2,
+    0.64,
+    0.255,
+    0.75
+   ]
+  ],
+  "top_opts": {
+   "erode": 27,
+   "min_area": 120
+  }
+ },
+ "mozaic": {
+  "title": "Mozaic",
+  "family": "Liquid foil",
+  "source": "mozaic",
+  "slots": [
+   {
+    "label": "Pixel light",
+    "match": "#b2b2b2"
+   },
+   {
+    "label": "Pixel main",
+    "match": "#bd0101"
+   },
+   {
+    "label": "Pixel dark",
+    "match": "#575756"
+   }
+  ],
+  "presets": [
+   [
+    "#b2b2b2",
+    "#bd0101",
+    "#575756"
+   ],
+   [
+    "#b2b2b2",
+    "#116c2e",
+    "#575756"
+   ]
+  ],
+  "extras": [
+   "#141414"
+  ],
+  "side_blank": [
+   [
+    0.54,
+    0.59,
+    0.68,
+    0.7
+   ],
+   [
+    0.785,
+    0.5,
+    0.84,
+    0.6
+   ],
+   [
+    0.81,
+    0.41,
+    0.88,
+    0.48
+   ]
+  ]
+ },
+ "net": {
+  "title": "Net",
+  "family": "Liquid foil",
+  "source": "net",
+  "slots": [
+   {
+    "label": "Fill",
+    "match": "#f5e557"
+   },
+   {
+    "label": "Net",
+    "match": "#000000"
+   },
+   {
+    "label": "Ghost net",
+    "match": "#9a9a9a"
+   }
+  ],
+  "presets": [
+   [
+    "#f5e557",
+    "#000000",
+    "#9a9a9a"
+   ]
+  ],
+  "extras": [],
+  "side_blank": [
+   [
+    0.562,
+    0.625,
+    0.672,
+    0.715
+   ],
+   [
+    0.795,
+    0.545,
+    0.855,
+    0.63
+   ]
+  ]
+ },
+ "flame": {
+  "title": "Flame",
+  "family": "Liquid foil",
+  "source": "flame",
+  "slots": [
+   {
+    "label": "Yellow",
+    "match": "#f5e557"
+   },
+   {
+    "label": "Ochre",
+    "match": "#bcaf64"
+   },
+   {
+    "label": "Orange",
+    "match": "#d17741"
+   },
+   {
+    "label": "Red",
+    "match": "#c7453e"
+   },
+   {
+    "label": "Sky",
+    "match": "#24a7ea"
+   },
+   {
+    "label": "Deep",
+    "match": "#244483"
+   }
+  ],
+  "presets": [
+   [
+    "#f5e557",
+    "#bcaf64",
+    "#d17741",
+    "#c7453e",
+    "#24a7ea",
+    "#244483"
+   ]
+  ],
+  "extras": [
+   "#141414"
+  ],
+  "side_blank": [
+   [
+    0.612,
+    0.645,
+    0.755,
+    0.76
+   ]
+  ]
+ }
+}

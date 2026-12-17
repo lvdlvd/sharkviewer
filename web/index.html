@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shark livery configurator</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <main id="stage">
+    <canvas id="view" aria-label="3D view of the aircraft"></canvas>
+    <div id="loading">Loading model…</div>
+    <div id="views" role="toolbar" aria-label="Camera">
+      <button data-view="three">3/4</button>
+      <button data-view="side">Side</button>
+      <button data-view="top">Top</button>
+      <button data-view="front">Front</button>
+      <button data-view="rear">Rear</button>
+      <button data-view="bottom">Under</button>
+      <label class="toggle"><input type="checkbox" id="spin"> Spin</label>
+    </div>
+  </main>
+
+  <aside id="panel">
+    <header>
+      <h1>Shark livery</h1>
+      <p class="sub">Schemes and colours from the 2023 look book</p>
+    </header>
+
+    <section>
+      <h2>Scheme</h2>
+      <div id="schemes" class="schemes"></div>
+      <div id="presets" class="presets"></div>
+    </section>
+
+    <section>
+      <h2>Colours</h2>
+      <div id="slots" class="slots"></div>
+      <p id="advice" class="advice" hidden>The look book advises lighter shades on composite parts: dark foils get hot in the sun. Check with SHARK.AERO before committing to a dark base.</p>
+    </section>
+
+    <section>
+      <h2>Registration</h2>
+      <div class="reg">
+        <input id="reg" maxlength="10" placeholder="e.g. HB-ABC" spellcheck="false" autocomplete="off">
+      </div>
+      <div id="regslot" class="slots"></div>
+    </section>
+
+    <section class="actions">
+      <button id="copy" class="primary">Copy link</button>
+      <button id="print">Print sheet</button>
+      <button id="reset">Reset</button>
+    </section>
+    <p id="toast" role="status" aria-live="polite"></p>
+    <footer>
+      Approximation from look-book artwork projected onto the kit model. Final artwork, colours and
+      placement are agreed with SHARK.AERO; selection is due 4 months before delivery.
+    </footer>
+  </aside>
+</div>
+
+<div id="picker" hidden>
+  <div class="picker-card" role="dialog" aria-modal="true" aria-labelledby="picker-title">
+    <div class="picker-head">
+      <h3 id="picker-title">Pick a colour</h3>
+      <button id="picker-close" aria-label="Close">×</button>
+    </div>
+    <div id="picker-grid"></div>
+    <div id="picker-info">&nbsp;</div>
+  </div>
+</div>
+
+<div id="sheet" aria-hidden="true"></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
